@@ -1,0 +1,7 @@
+{
+  "name": "IntegrityWatch",
+  "description": "An ethical governance platform for AI-powered corruption reporting and pattern detection, featuring secure, anonymous submissions and advanced risk analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
